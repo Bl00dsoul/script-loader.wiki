@@ -12,7 +12,7 @@ Usage:
 
 Or:  
 
-> loader.load( url, function(){
+> loader.load( url, function(){  
 >	
->	// call function loaded in url
+>	// call function loaded in url  
 > });  
